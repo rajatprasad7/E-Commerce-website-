@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="Utilits.ExtentreportListener"/>
+  </listeners>
+  <test thread-count="5" name="koginclass(failed)" verbose="0">
+    <classes>
+      <class name="testcase.Koginclass">
+        <methods>
+          <include name="browser"/>
+          <include name="Kogin"/>
+        </methods>
+      </class> <!-- testcase.Koginclass -->
+    </classes>
+  </test> <!-- koginclass(failed) -->
+</suite> <!-- Failed suite [Suite] -->
